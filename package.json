@@ -1,0 +1,45 @@
+{
+  "name": "helenabayhideaway",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": "26.15.0"
+  },
+  "volta": {
+    "node": "26.15.0"
+  },
+  "scripts": {
+    "preinstall": "node scripts/ensure-node.mjs",
+    "predev": "node scripts/ensure-node.mjs",
+    "dev": "next dev -p 3041",
+    "prebuild": "node scripts/ensure-node.mjs",
+    "build": "next build",
+    "prestart": "node scripts/ensure-node.mjs",
+    "start": "next start -p 3041",
+    "prelint": "node scripts/ensure-node.mjs",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@radix-ui/react-accordion": "1.3.1",
+    "@radix-ui/react-slot": "1.5.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.564.0",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "^3.7.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^26",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.2",
+    "postcss": "^8.5.32",
+    "tailwindcss": "^4.3.3",
+    "tw-animate-css": "^1.4.0",
+    "typescript": "5.7.3"
+  }
+}
