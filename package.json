@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "node": "26.15.0"
+    "node": "26.15.1"
   },
   "volta": {
-    "node": "26.15.0"
+    "node": "26.15.1"
   },
   "scripts": {
     "preinstall": "node scripts/ensure-node.mjs",
